@@ -9,7 +9,7 @@ Welcome to the CERN@school Cluster Sorter wiki!
 You'll need a terminal able to run `Python`. You'll also need the `NumPy`, `SciPy` and `matplotlib` packages installed. On Ubuntu-esque systems, type:
 
 ```bash
-sudo apt-get install python-numpy python-scipy python-matplotlib
+$ sudo apt-get install python-numpy python-scipy python-matplotlib
 ```
 
 On Mac systems, use... COMING SOON.
@@ -17,9 +17,74 @@ On Mac systems, use... COMING SOON.
 ###Getting the code
 
 ```bash
-git clone https://github.com/CERNatschool/cluster-sorter.git
+$ git clone https://github.com/CERNatschool/cluster-sorter.git
 ```
 
+##Getting started
+
+###Process the test data
+To get you started, we've supplied some data to process with the cluster finding code. The data were obtained at the Royal Institution of Great Britain by placing a CERN@school MX-10 detector next to the notebook of William Crookes, the discoverer of Thallium.
+
+The processing script, `process-frames.py`, runs over the data in the `inputPath` directory and writes the results to the `outputPath` directory. You need to create the latter directory. Let's do this now:
+
+```bash
+$ mkdir tmp
+```
+
+Then run the processing script with:
+
+```bash
+$ python process-frames.py testdata/crookes/ tmp/
+```
+
+After a while (depending on the speed of your computer), you should see the following output from the terminal:
+
+```bash
+*
+*======================================*
+* CERN@school - local frame processing *
+*======================================*
+*
+* Input path          : 'testdata/crookes/'
+* Output path         : 'tmp/'
+*
+```
+
+The directory `tmp` should now be full of results, which you can check with:
+
+```bash
+$ ls tmp/
+clusterplots  clusters  frameplots  frames  frames.json  klusters.json
+```
+
+We won't worry about what's in each of those directories for the moment. Let's try sorting the clusters.
+
+###Sorting the test data's clusters
+
+The `sort-clusters.py` Python script sorts the clusters that you've just extracted from the test data. You can run it with the following command:
+
+```bash
+$ python sort-clusters.py tmp/ types.json tmp/
+```
+
+...and you should get the following output:
+
+```bash
+===============================
+  CERN@school - Sort Clusters  
+===============================
+*
+* Input path          : 'tmp/'
+* Particle JSON       : 'types.json'
+* Output file         : 'tmp/'
+*
+*
+* Sorted 199 clusters!
+*
+* Sorting complete.
+* View your results by opening 'tmp//sorted/index.html' in a browser, e.g.
+* firefox tmp//sorted/index.html &
+```
 ##Useful links
 
 * [The CERN@school homepage](http://cernatschool.web.cern.ch)
