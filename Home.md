@@ -75,12 +75,29 @@ at the command line.)
 
 
 ###Make some plots
-```bash
+We can also visualise the different properties of the frames and clusters by making **plots** of the different numbers we've used our code to extract. Again, we've done this for you to start with - try:
 
+```bash
+$ python make-plots.py tmp/ tmp/
+*
+*==============================*
+* CERN@school - make the plots *
+*==============================*
+*
+* Input path          : 'tmp/'
+* Output path         : 'tmp/'
+*
+*
+* Plotting complete.
+* View your results by opening 'tmp//frameplots/' or 'tmp//clusterplots/' in a browser, e.g.
+* $ firefox tmp//frameplots//index.html &
+* $ firefox tmp//clusterplots//index.html &
 ```
 
+Follow those instructions and you should be able to see two webpages - one for the frames, one for the clusters - displaying the different plots for the Crookes dataset.
 
-Now that we've plotted the frame and cluster properties, let's try sorting the clusters.
+Now that we've plotted the frame and cluster properties, let's try _sorting_ the clusters into different particle types.
+
 
 ###Sorting the test data's clusters
 
