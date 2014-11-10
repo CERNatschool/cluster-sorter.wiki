@@ -28,6 +28,7 @@ To get you started, we've supplied some data to process with the cluster finding
 The processing script, `process-frames.py`, runs over the data in the `inputPath` directory and writes the results to the `outputPath` directory. You need to create the latter directory. Let's do this now:
 
 ```bash
+$ cd cluster-sorter
 $ mkdir tmp
 ```
 
@@ -54,10 +55,32 @@ The directory `tmp` should now be full of results, which you can check with:
 
 ```bash
 $ ls tmp/
-clusterplots  clusters  frameplots  frames  frames.json  klusters.json
+clusters  frames  frames.json  klusters.json
 ```
 
-We won't worry about what's in each of those directories for the moment. Let's try sorting the clusters.
+What you've done here is extract the properties of the data frames and clusters into the `frames.json` and `klusters.json` JSON files (more on [JSON files here](http://www.w3schools.com/json/)) - so we don't have to run the processing code again - and create image files of all the frames and the clusters so you can view them with:
+
+```bash
+$ ristretto tmp/frames/ &
+$ ristretto tmp/clusters/ &
+```
+
+(Press the left and right arrow keys to sift through the images. If you need to install the `ristretto` image viewer, use
+
+```bash
+$ sudo apt-get install ristretto
+```
+
+at the command line.)
+
+
+###Make some plots
+```bash
+
+```
+
+
+Now that we've plotted the frame and cluster properties, let's try sorting the clusters.
 
 ###Sorting the test data's clusters
 
