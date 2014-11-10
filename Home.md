@@ -125,6 +125,11 @@ $ python sort-clusters.py tmp/ types.json tmp/
 * View your results by opening 'tmp//sorted/index.html' in a browser, e.g.
 * firefox tmp//sorted/index.html &
 ```
+
+The webpage that appears in the Firefox browser should present you with a list of clickable particle types, each representing a particle type that the code has sorted the clusters into. Try clicking on each and looking at the different types. Can you spot the patterns? Once you start to look "under the hood" of the code, you'll see how the different types are decided upon.
+
+Good luck!
+
 ##Useful links
 
 * [The CERN@school homepage](http://cernatschool.web.cern.ch)
