@@ -57,3 +57,23 @@ Because the patterns from photons are so simple, we can count these automaticall
 _What other types of particle can we detect with the Timepix detector?_
 
 In principle, any charged particle will produce a pattern in the Timepix detector data. In other CERN@school projects, you'll be looking for protons, muons, heavy ion fragments... and much more!
+
+
+Classifying particles
+=====================
+
+_I've made a mistake. How can I delete a marker I've placed?_
+
+Click on the cross at the top-right of the marker to delete it.
+
+_I can't seem to mark two particles that are very close to each other. What should I do?_
+
+Once you place a marker, a circle appears around it that allows you to move the marker or delete it. Unfortunately this makes it difficult to place another marker on a particle close to the one you have just marked. You can get around this by placing the new marker away from the first one, and then dragging the new marker to where you actually want to place it.
+
+_There's a particle I'm not quite sure about - how should I classify it?_
+
+If a particle doesn't look like the alpha or beta examples we've shown here, you can classify it as an "ambiguous" particle. It will still count towards the analysis and will help us refine how we define alphas and betas, and the errors we quote when counting them.
+
+_I'd like to be able to zoom in on a particle - is this possible?_
+
+Unfortunately this isn't possible with Panoptes yet (though this will be possible in the future). For now, you can zoom in on the image with your browser if you need to.
