@@ -12,7 +12,7 @@ The Timepix detector, developed by the [Medipix2 Collaboration](http://medipix.w
 
 _How does it work?_
 
-The Timepix detector is a silicon detector. Simply put, ionising radiation hitting the silicon sensor of the detector creates clouds of electrical charge that are processed by thousands of tiny readout circuits. These signals are then converted into numbers, which can then be converted into pictures. We can use these numbers and pictures to tell us about the radiation we have measured.
+The Timepix detector uses the semiconducting element **silicon** to detect radiation/particles. Simply put, ionising radiation hitting the silicon sensor of the detector creates clouds of electrical charge that are processed by thousands of tiny readout circuits. These signals are then converted into numbers, which can then be converted into pictures. We can use these numbers and pictures to tell us about the radiation we have measured.
 
 _What is a "pixel"?_
 
@@ -20,7 +20,7 @@ The readout circuits of the Timepix detector are arranged into a 256 &times; 256
 
 ![An example of an image from a Timepix data frame.](http://cernatschool.web.cern.ch/sites/cernatschool.web.cern.ch/files/example-frame-crookes.png )
 
-The above image was produced from a one second measurement of the notebook of William Crookes, the co-discoverer of the radioactive element Thallium. In it you can see the patterns left by alpha, beta, and gamma radiation. It is these pictures like these that you will be analysing for CERN@school!
+The above image was produced from a one second measurement with a Timepix detector placed above one of William Crookes' notebooks. Crookes co-discovered of the radioactive element **Thallium**. In this image you can see the patterns left by alpha, beta, and gamma radiation. It is these pictures like these that you will be analysing for CERN@school!
 
 _What do the different pixel colours mean?_
 
@@ -28,7 +28,7 @@ Essentially, the different colours represent different relative energies of part
 
 ![The "hot" colour map used by CERN@school data visualisation.](http://cernatschool.web.cern.ch/sites/cernatschool.web.cern.ch/files/hot-colormap.jpg )
 
-**Note**: a "blue" pixel means no radiation has been detected by that pixel. We use this (instead of black) to make it easier to see the pixels that _have_ detected radiation.
+**Note**: a "blue" pixel in an image means that no radiation has been detected by that pixel. We use this (instead of black) to make it easier to see the pixels that _have_ detected radiation.
 
 
 The particles
@@ -36,6 +36,24 @@ The particles
 
 _What do alpha particles look like?_
 
-Alpha particles - helium nuclei with a +2 charge - leave big "blobs" of charge when they interact with the silicon detector. The resultant charge cloud diffuses out from the original point of contact with the detector surface, meaning that many pixels are activated in a circular shape. Some examples are shown in the figure below:
+Alpha particles - helium nuclei with a +2 charge - leave big "blobs" of charge when they interact with the silicon detector. The resultant charge cloud diffuses out from the original point of contact with the detector surface, meaning that many pixels are activated in a circular shape. Some examples are shown in the figure below.
 
-![An alpha particle candidate cluster](http://cernatschool.web.cern.ch/sites/cernatschool.web.cern.ch/files/alpha-examples.jpg )
+![Examples of alpha particle candidate clusters.](http://cernatschool.web.cern.ch/sites/cernatschool.web.cern.ch/files/alpha-examples.jpg )
+
+_What do beta particles look like?_
+
+Beta particles - electrons or positrons - scatter through the silicon sensor, activating a trail of pixels as they do so. These trails can be short or long, straight or curly, depending on the energy of the particle when it hits the silicon. Some examples are shown in the figure below.
+
+![Examples of beta particle candidate clusters.](http://cernatschool.web.cern.ch/sites/cernatschool.web.cern.ch/files/beta-examples.jpg )
+
+_What does gamma radiation look like?_
+
+Gamma radiation - or indeed photons of any energy - only activate one, two, three or four pixels at a time, depending on where the photon hits the silicon relative to a pixel's readout circuit.
+
+_Why don't we classify gamma radiation here?_
+
+Because the patterns from photons are so simple, we can count these automatically with a computer algorithm.
+
+_What other types of particle can we detect with the Timepix detector?_
+
+In principle, any charged particle will produce a pattern in the Timepix detector data. In other CERN@school projects, you'll be looking for protons, muons, heavy ion fragments... and much more!
