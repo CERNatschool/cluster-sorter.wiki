@@ -18,7 +18,7 @@ _What is a "pixel"?_
 
 The readout circuits of the Timepix detector are arranged into a 256 &times; 256 grid beneath the silicon sensor. Each of these 65,536 channels can measure the charge caused by the radiation/particles hitting the silicon above it, producing a number. Mapping these numbers to a colour, it becomes possible to make an 256 &times; 256 picture of the radiation consisting of 65,536 "picture elements" or **pixels** like the example shown below.
 
-![An example of an image from a Timepix data frame.](http://cernatschool.web.cern.ch/sites/cernatschool.web.cern.ch/files/example-frame-crookes.png )
+![An example of an image from a Timepix data frame.](http://cernatschool.web.cern.ch/sites/cernatschool.web.cern.ch/files/example-frame-crookes-training.png )
 
 The above image was produced from a one second measurement with a Timepix detector placed above one of William Crookes' notebooks. Crookes co-discovered the radioactive element **Thallium**. In this image you can see the patterns left by alpha, beta, and gamma radiation. It is these pictures like these that you will be analysing for CERN@school!
 
@@ -69,10 +69,6 @@ Click on the cross at the top-right of the marker to delete it.
 _I can't seem to mark two particles that are very close to each other. What should I do?_
 
 Once you place a marker, a circle appears around it that allows you to move the marker or delete it. Unfortunately this makes it difficult to place another marker on a particle close to the one you have just marked. You can get around this by placing the new marker away from the first one, and then dragging the new marker to where you actually want to place it.
-
-_There's a particle I'm not quite sure about - how should I classify it?_
-
-If a particle doesn't look like the alpha or beta examples we've shown here, you can classify it as an "ambiguous" particle. It will still count towards the analysis and will help us refine how we define alphas and betas, and the errors we quote when counting them.
 
 _I'd like to be able to zoom in on a particle - is this possible?_
 
