@@ -20,7 +20,7 @@ The readout circuits of the Timepix detector are arranged into a 256 &times; 256
 
 ![An example of an image from a Timepix data frame.](http://cernatschool.web.cern.ch/sites/cernatschool.web.cern.ch/files/example-frame-crookes.png )
 
-The above image was produced from a one second measurement with a Timepix detector placed above one of William Crookes' notebooks. Crookes co-discovered of the radioactive element **Thallium**. In this image you can see the patterns left by alpha, beta, and gamma radiation. It is these pictures like these that you will be analysing for CERN@school!
+The above image was produced from a one second measurement with a Timepix detector placed above one of William Crookes' notebooks. Crookes co-discovered the radioactive element **Thallium**. In this image you can see the patterns left by alpha, beta, and gamma radiation. It is these pictures like these that you will be analysing for CERN@school!
 
 _What do the different pixel colours mean?_
 
