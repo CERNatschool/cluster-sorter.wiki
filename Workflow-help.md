@@ -29,6 +29,9 @@ If two blobs are very close together, you can create a new marker for the second
 
 **Do you think there are there any beta particles in this frame of data?**
 
+* Yes
+* No
+
 _Need some help?_
 
 Beta particles - electrons or positrons - scatter through the silicon sensor, activating a trail of pixels as they do so. These trails can be short or long, straight or curly, depending on the energy of the particle when it hits the silicon. Some examples are shown below.
@@ -40,6 +43,8 @@ Can you see any in the frame you're classifying?
 
 **Please place a marker on every beta particle you can see in the Timepix frame.**
 
+* Beta marker
+
 _Need some help?_
 
 Use the **Beta marker** drawing tool to place a cross somewhere along the beta "track" in the image, as shown below.
@@ -49,3 +54,30 @@ Use the **Beta marker** drawing tool to place a cross somewhere along the beta "
 If you make a mistake, you can either click-and-drag the marker to the correct position, or delete the marker by clicking on the cross at the top-right corner of the marker.
 
 If two tracks are very close together, you can create a new marker for the second track by clicking somewhere else on the image and then dragging it into the correct position.
+
+
+**Are there any particles you are not sure about in this frame of data?**
+
+* Yes
+* No
+
+_Need some help?_
+
+Sometimes it's difficult to tell exactly if a particle is an alpha, a beta, or something else entirely. That's OK though - after all, we can never be certain with science. To allow for this, you can mark particles you are unsure about with the **Ambiguity marker**. This will let us know that there's an interesting particle to look at in the frame so we can investigate further.
+
+You never know, you might have spotted something completely new!
+
+
+**Place a marker on any of the particles you are not sure about in this frame of data.**
+
+* Ambiguity marker
+
+_Need some help?_
+
+Use the **Ambiguity marker** drawing tool to place a cross somewhere along the particle you are unsure about in the image. For example, the cluster below is quite blobby - like an alpha - but has a little beta-like "tail" too.
+
+![Using the Beta marker](http://cernatschool.web.cern.ch/sites/cernatschool.web.cern.ch/files/ambiguity-marker.png )
+
+If you make a mistake, you can either click-and-drag the marker to the correct position, or delete the marker by clicking on the cross at the top-right corner of the marker.
+
+If two particles are very close together, you can create a new marker for the second particle by clicking somewhere else on the image and then dragging it into the correct position.
